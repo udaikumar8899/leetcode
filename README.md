@@ -19,6 +19,7 @@
 | [0054-spiral-matrix](https://github.com/udaikumar8899/leetcode/tree/master/0054-spiral-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/udaikumar8899/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0724-find-pivot-index](https://github.com/udaikumar8899/leetcode/tree/master/0724-find-pivot-index) |
+| [1672-richest-customer-wealth](https://github.com/udaikumar8899/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -39,6 +40,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/udaikumar8899/leetcode/tree/master/0054-spiral-matrix) |
+| [1672-richest-customer-wealth](https://github.com/udaikumar8899/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
 | ------- |
